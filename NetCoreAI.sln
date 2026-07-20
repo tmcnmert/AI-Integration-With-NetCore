@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.7.11925.98 stable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NetCoreAI.Project01_ApiDemo", "NetCoreAI.Project01_ApiDemo\NetCoreAI.Project01_ApiDemo.csproj", "{B78E9DC6-8015-49B5-B3E4-001F0681E2F1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NetCoreAI.Project02_ApiConsumeUI", "NetCoreAI.Project02_ApiConsumeUI\NetCoreAI.Project02_ApiConsumeUI.csproj", "{27E20A60-C0F0-4F91-9668-3FECFF2C81D1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NetCoreAIProject03_RapidApi", "NetCoreAIProject03_RapidApi\NetCoreAIProject03_RapidApi.csproj", "{72D65938-F433-4B79-9C5B-8D8FEC4C6A5C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NetCoreAIProject04_OpenAIChat", "NetCoreAIProject04_OpenAIChat\NetCoreAIProject04_OpenAIChat.csproj", "{95E45008-EAEC-4F78-B75B-FA8209A868FC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NetCoreAIProject05_OpenAIWhisperAudioToText", "NetCoreAIProject05_OpenAIWhisperAudioToText\NetCoreAIProject05_OpenAIWhisperAudioToText.csproj", "{EEF6F8E8-F706-438D-95CD-67DE4B8306BB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NetCoreAIProject06_DallEImageGeneration", "NetCoreAIProject06_DallEImageGeneration\NetCoreAIProject06_DallEImageGeneration.csproj", "{76BA6F43-F055-4E98-A148-60E3DCDDC65D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B78E9DC6-8015-49B5-B3E4-001F0681E2F1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B78E9DC6-8015-49B5-B3E4-001F0681E2F1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B78E9DC6-8015-49B5-B3E4-001F0681E2F1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B78E9DC6-8015-49B5-B3E4-001F0681E2F1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{27E20A60-C0F0-4F91-9668-3FECFF2C81D1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{27E20A60-C0F0-4F91-9668-3FECFF2C81D1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{27E20A60-C0F0-4F91-9668-3FECFF2C81D1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{27E20A60-C0F0-4F91-9668-3FECFF2C81D1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{72D65938-F433-4B79-9C5B-8D8FEC4C6A5C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{72D65938-F433-4B79-9C5B-8D8FEC4C6A5C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{72D65938-F433-4B79-9C5B-8D8FEC4C6A5C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{72D65938-F433-4B79-9C5B-8D8FEC4C6A5C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{95E45008-EAEC-4F78-B75B-FA8209A868FC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{95E45008-EAEC-4F78-B75B-FA8209A868FC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{95E45008-EAEC-4F78-B75B-FA8209A868FC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{95E45008-EAEC-4F78-B75B-FA8209A868FC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EEF6F8E8-F706-438D-95CD-67DE4B8306BB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EEF6F8E8-F706-438D-95CD-67DE4B8306BB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EEF6F8E8-F706-438D-95CD-67DE4B8306BB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EEF6F8E8-F706-438D-95CD-67DE4B8306BB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{76BA6F43-F055-4E98-A148-60E3DCDDC65D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{76BA6F43-F055-4E98-A148-60E3DCDDC65D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{76BA6F43-F055-4E98-A148-60E3DCDDC65D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{76BA6F43-F055-4E98-A148-60E3DCDDC65D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1CB8ACBA-60F9-40F3-AC0A-9CC8C27F5F56}
+	EndGlobalSection
+EndGlobal
